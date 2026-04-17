@@ -1,0 +1,544 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{6729B379-08B2-434B-BB8F-8B2BD694D58A}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Yoga.Tools</RootNamespace>
+    <AssemblyName>Tools</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\Bin\debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\bin\x64\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'remote|AnyCPU'">
+    <OutputPath>\\192.168.1.26\remote\data\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>..\bin\x64\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>..\bin\x64\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'remote|x64'">
+    <OutputPath>bin\x64\remote\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'remote|x86'">
+    <OutputPath>bin\x86\remote\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="halcondotnet, Version=13.0.1.1, Culture=neutral, PublicKeyToken=4973bed59ddbf2b8, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Bin\x64\halcondotnet.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net, Version=1.2.11.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Bin\release\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+    <Reference Include="unvell.ReoScript">
+      <HintPath>C:\Users\lenovo\Documents\Visual Studio 2015\Projects\ReoScriptTest\ReoScriptTest\bin\Debug\unvell.ReoScript.dll</HintPath>
+    </Reference>
+    <Reference Include="unvell.ReoScript.EditorLib">
+      <HintPath>C:\Users\lenovo\Documents\Visual Studio 2015\Projects\ReoScriptTest\ReoScriptTest\bin\Debug\unvell.ReoScript.EditorLib.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AreaJudgment\AreaJudgmentTool.cs" />
+    <Compile Include="AreaJudgment\AreaJudgmentToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="AreaJudgment\AreaJudgmentToolUnit.Designer.cs">
+      <DependentUpon>AreaJudgmentToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AreaJudgment\BlobParam.cs" />
+    <Compile Include="BarCode\BarCodeTool.cs" />
+    <Compile Include="BarCode\BarCodeToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="BarCode\BarCodeToolUnit.Designer.cs">
+      <DependentUpon>BarCodeToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Calib9Point\Calib9PointTool.cs" />
+    <Compile Include="Calib9Point\Calib9PointToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Calib9Point\Calib9PointToolUnit.Designer.cs">
+      <DependentUpon>Calib9PointToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Code1D\Code1DTool.cs" />
+    <Compile Include="Code1D\Code1DToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Code1D\Code1DToolUnit.Designer.cs">
+      <DependentUpon>Code1DToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Code2D\Code2DTool.cs" />
+    <Compile Include="Code2D\Code2DToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Code2D\Code2DToolUnit.Designer.cs">
+      <DependentUpon>Code2DToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Convert3DTo2D\Convert3DTo2DTool.cs" />
+    <Compile Include="Convert3DTo2D\Convert3DTo2DToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Convert3DTo2D\Convert3DTo2DToolUnit.Designer.cs">
+      <DependentUpon>Convert3DTo2DToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ExoticCheck\ExoticCheckTool.cs" />
+    <Compile Include="ExoticCheck\ExoticCheckUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ExoticCheck\ExoticCheckUnit.Designer.cs">
+      <DependentUpon>ExoticCheckUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ExtractColor\ExtractColorTool.cs" />
+    <Compile Include="ExtractColor\ExtractColorToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ExtractColor\ExtractColorToolUnit.Designer.cs">
+      <DependentUpon>ExtractColorToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DynThreshold\DynThresholdTool.cs" />
+    <Compile Include="DynThreshold\DynThresholdToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DynThreshold\DynThresholdToolUnit.Designer.cs">
+      <DependentUpon>DynThresholdToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Factory\frmToolSelect.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Factory\frmToolSelect.Designer.cs">
+      <DependentUpon>frmToolSelect.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Factory\frmToolSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Factory\frmToolSetting.Designer.cs">
+      <DependentUpon>frmToolSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Factory\ICalibration.cs" />
+    <Compile Include="Factory\Image3Dto2D.cs" />
+    <Compile Include="Factory\Image3Dto2DUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Factory\Image3Dto2DUnit.Designer.cs">
+      <DependentUpon>Image3Dto2DUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Factory\IOCRTool.cs" />
+    <Compile Include="Factory\IToolEnable.cs" />
+    <Compile Include="Factory\IToolRun.cs" />
+    <Compile Include="Factory\Mat2DManger.cs" />
+    <Compile Include="Factory\Mat2DMangerUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Factory\Mat2DMangerUnit.Designer.cs">
+      <DependentUpon>Mat2DMangerUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Factory\PointD.cs" />
+    <Compile Include="Factory\SacleImagePretreatment.cs" />
+    <Compile Include="Factory\SacleImagePretreatmentUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Factory\SacleImagePretreatmentUnit.Designer.cs">
+      <DependentUpon>SacleImagePretreatmentUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FitMark\FitMarkTool.cs" />
+    <Compile Include="FitMark\FitMarkTool1Unit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="FitMark\FitMarkTool1Unit.Designer.cs">
+      <DependentUpon>FitMarkTool1Unit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FitMark\spoke.cs" />
+    <Compile Include="FlatnessCheck\FlatnessCheckTool.cs" />
+    <Compile Include="FlatnessCheck\FlatnessCheckUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="FlatnessCheck\FlatnessCheckUnit.Designer.cs">
+      <DependentUpon>FlatnessCheckUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HeightCheck\HeightCheckTool.cs" />
+    <Compile Include="HeightCheck\HeightCheckUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="HeightCheck\HeightCheckUnit.Designer.cs">
+      <DependentUpon>HeightCheckUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ImgSave\ImageSave.cs" />
+    <Compile Include="ImgSave\ImgSaveUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ImgSave\ImgSaveUnit.Designer.cs">
+      <DependentUpon>ImgSaveUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Matchings\MatchingsTool.cs" />
+    <Compile Include="Matchings\MatchingsUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Matchings\MatchingsUnit.Designer.cs">
+      <DependentUpon>MatchingsUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Matching\MatchingOptStatistics.cs" />
+    <Compile Include="Matching\MatchingStatus.cs" />
+    <Compile Include="Factory\IMatching.cs" />
+    <Compile Include="Matching\MatchingTool.cs" />
+    <Compile Include="Matching\MatchingOpt.cs" />
+    <Compile Include="Matching\MatchingOptSpeed.cs" />
+    <Compile Include="Matching\MatchingParam.cs" />
+    <Compile Include="Matching\MatchingResult.cs" />
+    <Compile Include="Matching\MatchingToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Matching\MatchingToolUnit.Designer.cs">
+      <DependentUpon>MatchingToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Factory\ToolsFactory.cs" />
+    <Compile Include="Metrology\FormSelectMetrologyItem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Metrology\FormSelectMetrologyItem.Designer.cs">
+      <DependentUpon>FormSelectMetrologyItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Metrology\MetrologyItem.cs" />
+    <Compile Include="Metrology\MetrologyMessage.cs" />
+    <Compile Include="Metrology\MetrologyTool.cs" />
+    <Compile Include="Metrology\MetrologyParam.cs" />
+    <Compile Include="Metrology\MetrologyResult.cs" />
+    <Compile Include="Metrology\MetrologyToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Metrology\MetrologyToolUnit.Designer.cs">
+      <DependentUpon>MetrologyToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NccMatching\NccMatchingTool.cs" />
+    <Compile Include="NccMatching\NccMatchingToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NccMatching\NccMatchingToolUnit.Designer.cs">
+      <DependentUpon>NccMatchingToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NutHeight\NutHeightTool.cs" />
+    <Compile Include="NutHeight\NutHeightUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NutHeight\NutHeightUnit.Designer.cs">
+      <DependentUpon>NutHeightUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OcrHand\OcrHandTool.cs" />
+    <Compile Include="OcrHand\OcrHandToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="OcrHand\OcrHandToolUnit.Designer.cs">
+      <DependentUpon>OcrHandToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OCRManger\OCRMangerTool.cs" />
+    <Compile Include="OCRManger\OCRMangerToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="OCRManger\OCRMangerToolUnit.Designer.cs">
+      <DependentUpon>OCRMangerToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OCR\OcrPram.cs" />
+    <Compile Include="OCR\OCRTool.cs" />
+    <Compile Include="OCR\OCRToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="OCR\OCRToolUnit.Designer.cs">
+      <DependentUpon>OCRToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PinCheck\BlobParam.cs" />
+    <Compile Include="PinCheck\PinCheckTool.cs" />
+    <Compile Include="PinCheck\PinCheckToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PinCheck\PinCheckToolUnit.Designer.cs">
+      <DependentUpon>PinCheckToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PreTreat\PreTreatBase.cs" />
+    <Compile Include="PreTreat\PreTreatManger.cs" />
+    <Compile Include="PreTreat\PreTreatUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PreTreat\PreTreatUnit.Designer.cs">
+      <DependentUpon>PreTreatUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PreTreat\ScaleImage.cs" />
+    <Compile Include="PrintCheck\EnumInfo.cs" />
+    <Compile Include="PrintCheck\PrintCheckTool.cs" />
+    <Compile Include="PrintCheck\PrintCheckEventArgs.cs" />
+    <Compile Include="PrintCheck\PrintCheckToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PrintCheck\PrintCheckToolUnit.Designer.cs">
+      <DependentUpon>PrintCheckToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Factory\ToolBase.cs" />
+    <Compile Include="Factory\ToolsSettingUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Factory\ToolsSettingUnit.Designer.cs">
+      <DependentUpon>ToolsSettingUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Script\ScriptTool.cs" />
+    <Compile Include="Script\ScriptToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Script\ScriptToolUnit.Designer.cs">
+      <DependentUpon>ScriptToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ShapeMatching\ShapeMatchingTool.cs" />
+    <Compile Include="ShapeMatching\ToolDemoUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ShapeMatching\ToolDemoUnit.Designer.cs">
+      <DependentUpon>ToolDemoUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SkewCheck\SkewCheckTool.cs" />
+    <Compile Include="SkewCheck\SkewCheckToolUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SkewCheck\SkewCheckToolUnit.Designer.cs">
+      <DependentUpon>SkewCheckToolUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SkewsHeight\SkewsHeightTool.cs" />
+    <Compile Include="SkewsHeight\SkewsHeightUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SkewsHeight\SkewsHeightUnit.Designer.cs">
+      <DependentUpon>SkewsHeightUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ToolDemo\ToolDemo.cs" />
+    <Compile Include="ToolDemo\ToolDemoUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ToolDemo\ToolDemoUnit.Designer.cs">
+      <DependentUpon>ToolDemoUnit.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="AreaJudgment\AreaJudgmentToolUnit.resx">
+      <DependentUpon>AreaJudgmentToolUnit.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BarCode\BarCodeToolUnit.resx">
+      <DependentUpon>BarCodeToolUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Calib9Point\Calib9PointToolUnit.resx">
+      <DependentUpon>Calib9PointToolUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Code1D\Code1DToolUnit.resx">
+      <DependentUpon>Code1DToolUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Code2D\Code2DToolUnit.resx">
+      <DependentUpon>Code2DToolUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Convert3DTo2D\Convert3DTo2DToolUnit.resx">
+      <DependentUpon>Convert3DTo2DToolUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExoticCheck\ExoticCheckUnit.resx">
+      <DependentUpon>ExoticCheckUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExtractColor\ExtractColorToolUnit.resx">
+      <DependentUpon>ExtractColorToolUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DynThreshold\DynThresholdToolUnit.resx">
+      <DependentUpon>DynThresholdToolUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Factory\frmToolSelect.resx">
+      <DependentUpon>frmToolSelect.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Factory\frmToolSetting.resx">
+      <DependentUpon>frmToolSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Factory\Image3Dto2DUnit.resx">
+      <DependentUpon>Image3Dto2DUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Factory\Mat2DMangerUnit.resx">
+      <DependentUpon>Mat2DMangerUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Factory\SacleImagePretreatmentUnit.resx">
+      <DependentUpon>SacleImagePretreatmentUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FitMark\FitMarkTool1Unit.resx">
+      <DependentUpon>FitMarkTool1Unit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FlatnessCheck\FlatnessCheckUnit.resx">
+      <DependentUpon>FlatnessCheckUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HeightCheck\HeightCheckUnit.resx">
+      <DependentUpon>HeightCheckUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ImgSave\ImgSaveUnit.resx">
+      <DependentUpon>ImgSaveUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Matchings\MatchingsUnit.resx">
+      <DependentUpon>MatchingsUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Matching\MatchingToolUnit.resx">
+      <DependentUpon>MatchingToolUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Factory\ToolsSettingUnit.resx">
+      <DependentUpon>ToolsSettingUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Metrology\FormSelectMetrologyItem.resx">
+      <DependentUpon>FormSelectMetrologyItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Metrology\MetrologyToolUnit.resx">
+      <DependentUpon>MetrologyToolUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NccMatching\NccMatchingToolUnit.resx">
+      <DependentUpon>NccMatchingToolUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NutHeight\NutHeightUnit.resx">
+      <DependentUpon>NutHeightUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OcrHand\OcrHandToolUnit.resx">
+      <DependentUpon>OcrHandToolUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OCRManger\OCRMangerToolUnit.resx">
+      <DependentUpon>OCRMangerToolUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OCR\OCRToolUnit.resx">
+      <DependentUpon>OCRToolUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PinCheck\PinCheckToolUnit.resx">
+      <DependentUpon>PinCheckToolUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PreTreat\PreTreatUnit.resx">
+      <DependentUpon>PreTreatUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintCheck\PrintCheckToolUnit.resx">
+      <DependentUpon>PrintCheckToolUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Script\ScriptToolUnit.resx">
+      <DependentUpon>ScriptToolUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ShapeMatching\ToolDemoUnit.resx">
+      <DependentUpon>ToolDemoUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SkewCheck\SkewCheckToolUnit.resx">
+      <DependentUpon>SkewCheckToolUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SkewsHeight\SkewsHeightUnit.resx">
+      <DependentUpon>SkewsHeightUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ToolDemo\ToolDemoUnit.resx">
+      <DependentUpon>ToolDemoUnit.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Camera\Camera.csproj">
+      <Project>{aeb26555-409e-4c3d-9e96-45892f0a3cdc}</Project>
+      <Name>Camera</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common\Common.csproj">
+      <Project>{3c87bd07-1988-4c45-b7fc-efb1c59c0cc3}</Project>
+      <Name>Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ImageControl\ImageControl.csproj">
+      <Project>{38fd44d6-4d1e-422f-8435-2db7ed17beb5}</Project>
+      <Name>ImageControl</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

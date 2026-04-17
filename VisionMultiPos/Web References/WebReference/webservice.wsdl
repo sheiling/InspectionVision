@@ -1,0 +1,603 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="CheckPrintMingPai">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="IMEI" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ProcCode" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CheckPrintMingPaiResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CheckPrintMingPaiResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SpotCheck">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="JsonText" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="SpotCheckResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="SpotCheckResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TPJieYa">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="JsonText" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TPJieYaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="TPJieYaResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PressingCheck">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="JsonText" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PressingCheckResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PressingCheckResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PressingResult">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="JsonText" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PressingResultResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PressingResultResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="testCheck">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="JsonText" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="testCheckResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="testCheckResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="testResult">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="JsonText" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="testResultResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="testResultResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="string" nillable="true" type="s:string" />
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="CheckPrintMingPaiSoapIn">
+    <wsdl:part name="parameters" element="tns:CheckPrintMingPai" />
+  </wsdl:message>
+  <wsdl:message name="CheckPrintMingPaiSoapOut">
+    <wsdl:part name="parameters" element="tns:CheckPrintMingPaiResponse" />
+  </wsdl:message>
+  <wsdl:message name="SpotCheckSoapIn">
+    <wsdl:part name="parameters" element="tns:SpotCheck" />
+  </wsdl:message>
+  <wsdl:message name="SpotCheckSoapOut">
+    <wsdl:part name="parameters" element="tns:SpotCheckResponse" />
+  </wsdl:message>
+  <wsdl:message name="TPJieYaSoapIn">
+    <wsdl:part name="parameters" element="tns:TPJieYa" />
+  </wsdl:message>
+  <wsdl:message name="TPJieYaSoapOut">
+    <wsdl:part name="parameters" element="tns:TPJieYaResponse" />
+  </wsdl:message>
+  <wsdl:message name="PressingCheckSoapIn">
+    <wsdl:part name="parameters" element="tns:PressingCheck" />
+  </wsdl:message>
+  <wsdl:message name="PressingCheckSoapOut">
+    <wsdl:part name="parameters" element="tns:PressingCheckResponse" />
+  </wsdl:message>
+  <wsdl:message name="PressingResultSoapIn">
+    <wsdl:part name="parameters" element="tns:PressingResult" />
+  </wsdl:message>
+  <wsdl:message name="PressingResultSoapOut">
+    <wsdl:part name="parameters" element="tns:PressingResultResponse" />
+  </wsdl:message>
+  <wsdl:message name="testCheckSoapIn">
+    <wsdl:part name="parameters" element="tns:testCheck" />
+  </wsdl:message>
+  <wsdl:message name="testCheckSoapOut">
+    <wsdl:part name="parameters" element="tns:testCheckResponse" />
+  </wsdl:message>
+  <wsdl:message name="testResultSoapIn">
+    <wsdl:part name="parameters" element="tns:testResult" />
+  </wsdl:message>
+  <wsdl:message name="testResultSoapOut">
+    <wsdl:part name="parameters" element="tns:testResultResponse" />
+  </wsdl:message>
+  <wsdl:message name="CheckPrintMingPaiHttpGetIn">
+    <wsdl:part name="IMEI" type="s:string" />
+    <wsdl:part name="ProcCode" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="CheckPrintMingPaiHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="SpotCheckHttpGetIn">
+    <wsdl:part name="JsonText" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="SpotCheckHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="TPJieYaHttpGetIn">
+    <wsdl:part name="JsonText" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="TPJieYaHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="PressingCheckHttpGetIn">
+    <wsdl:part name="JsonText" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="PressingCheckHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="PressingResultHttpGetIn">
+    <wsdl:part name="JsonText" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="PressingResultHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="testCheckHttpGetIn">
+    <wsdl:part name="JsonText" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="testCheckHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="testResultHttpGetIn">
+    <wsdl:part name="JsonText" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="testResultHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="CheckPrintMingPaiHttpPostIn">
+    <wsdl:part name="IMEI" type="s:string" />
+    <wsdl:part name="ProcCode" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="CheckPrintMingPaiHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="SpotCheckHttpPostIn">
+    <wsdl:part name="JsonText" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="SpotCheckHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="TPJieYaHttpPostIn">
+    <wsdl:part name="JsonText" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="TPJieYaHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="PressingCheckHttpPostIn">
+    <wsdl:part name="JsonText" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="PressingCheckHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="PressingResultHttpPostIn">
+    <wsdl:part name="JsonText" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="PressingResultHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="testCheckHttpPostIn">
+    <wsdl:part name="JsonText" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="testCheckHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="testResultHttpPostIn">
+    <wsdl:part name="JsonText" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="testResultHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:portType name="WebServiceSoap">
+    <wsdl:operation name="CheckPrintMingPai">
+      <wsdl:input message="tns:CheckPrintMingPaiSoapIn" />
+      <wsdl:output message="tns:CheckPrintMingPaiSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SpotCheck">
+      <wsdl:input message="tns:SpotCheckSoapIn" />
+      <wsdl:output message="tns:SpotCheckSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TPJieYa">
+      <wsdl:input message="tns:TPJieYaSoapIn" />
+      <wsdl:output message="tns:TPJieYaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PressingCheck">
+      <wsdl:input message="tns:PressingCheckSoapIn" />
+      <wsdl:output message="tns:PressingCheckSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PressingResult">
+      <wsdl:input message="tns:PressingResultSoapIn" />
+      <wsdl:output message="tns:PressingResultSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="testCheck">
+      <wsdl:input message="tns:testCheckSoapIn" />
+      <wsdl:output message="tns:testCheckSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="testResult">
+      <wsdl:input message="tns:testResultSoapIn" />
+      <wsdl:output message="tns:testResultSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="WebServiceHttpGet">
+    <wsdl:operation name="CheckPrintMingPai">
+      <wsdl:input message="tns:CheckPrintMingPaiHttpGetIn" />
+      <wsdl:output message="tns:CheckPrintMingPaiHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SpotCheck">
+      <wsdl:input message="tns:SpotCheckHttpGetIn" />
+      <wsdl:output message="tns:SpotCheckHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TPJieYa">
+      <wsdl:input message="tns:TPJieYaHttpGetIn" />
+      <wsdl:output message="tns:TPJieYaHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PressingCheck">
+      <wsdl:input message="tns:PressingCheckHttpGetIn" />
+      <wsdl:output message="tns:PressingCheckHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PressingResult">
+      <wsdl:input message="tns:PressingResultHttpGetIn" />
+      <wsdl:output message="tns:PressingResultHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="testCheck">
+      <wsdl:input message="tns:testCheckHttpGetIn" />
+      <wsdl:output message="tns:testCheckHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="testResult">
+      <wsdl:input message="tns:testResultHttpGetIn" />
+      <wsdl:output message="tns:testResultHttpGetOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="WebServiceHttpPost">
+    <wsdl:operation name="CheckPrintMingPai">
+      <wsdl:input message="tns:CheckPrintMingPaiHttpPostIn" />
+      <wsdl:output message="tns:CheckPrintMingPaiHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="SpotCheck">
+      <wsdl:input message="tns:SpotCheckHttpPostIn" />
+      <wsdl:output message="tns:SpotCheckHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TPJieYa">
+      <wsdl:input message="tns:TPJieYaHttpPostIn" />
+      <wsdl:output message="tns:TPJieYaHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PressingCheck">
+      <wsdl:input message="tns:PressingCheckHttpPostIn" />
+      <wsdl:output message="tns:PressingCheckHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PressingResult">
+      <wsdl:input message="tns:PressingResultHttpPostIn" />
+      <wsdl:output message="tns:PressingResultHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="testCheck">
+      <wsdl:input message="tns:testCheckHttpPostIn" />
+      <wsdl:output message="tns:testCheckHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="testResult">
+      <wsdl:input message="tns:testResultHttpPostIn" />
+      <wsdl:output message="tns:testResultHttpPostOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="WebServiceSoap" type="tns:WebServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="CheckPrintMingPai">
+      <soap:operation soapAction="http://tempuri.org/CheckPrintMingPai" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SpotCheck">
+      <soap:operation soapAction="http://tempuri.org/SpotCheck" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TPJieYa">
+      <soap:operation soapAction="http://tempuri.org/TPJieYa" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PressingCheck">
+      <soap:operation soapAction="http://tempuri.org/PressingCheck" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PressingResult">
+      <soap:operation soapAction="http://tempuri.org/PressingResult" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="testCheck">
+      <soap:operation soapAction="http://tempuri.org/testCheck" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="testResult">
+      <soap:operation soapAction="http://tempuri.org/testResult" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebServiceSoap12" type="tns:WebServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="CheckPrintMingPai">
+      <soap12:operation soapAction="http://tempuri.org/CheckPrintMingPai" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SpotCheck">
+      <soap12:operation soapAction="http://tempuri.org/SpotCheck" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TPJieYa">
+      <soap12:operation soapAction="http://tempuri.org/TPJieYa" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PressingCheck">
+      <soap12:operation soapAction="http://tempuri.org/PressingCheck" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PressingResult">
+      <soap12:operation soapAction="http://tempuri.org/PressingResult" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="testCheck">
+      <soap12:operation soapAction="http://tempuri.org/testCheck" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="testResult">
+      <soap12:operation soapAction="http://tempuri.org/testResult" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebServiceHttpGet" type="tns:WebServiceHttpGet">
+    <http:binding verb="GET" />
+    <wsdl:operation name="CheckPrintMingPai">
+      <http:operation location="/CheckPrintMingPai" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SpotCheck">
+      <http:operation location="/SpotCheck" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TPJieYa">
+      <http:operation location="/TPJieYa" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PressingCheck">
+      <http:operation location="/PressingCheck" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PressingResult">
+      <http:operation location="/PressingResult" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="testCheck">
+      <http:operation location="/testCheck" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="testResult">
+      <http:operation location="/testResult" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebServiceHttpPost" type="tns:WebServiceHttpPost">
+    <http:binding verb="POST" />
+    <wsdl:operation name="CheckPrintMingPai">
+      <http:operation location="/CheckPrintMingPai" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SpotCheck">
+      <http:operation location="/SpotCheck" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TPJieYa">
+      <http:operation location="/TPJieYa" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PressingCheck">
+      <http:operation location="/PressingCheck" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PressingResult">
+      <http:operation location="/PressingResult" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="testCheck">
+      <http:operation location="/testCheck" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="testResult">
+      <http:operation location="/testResult" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="WebService">
+    <wsdl:port name="WebServiceSoap" binding="tns:WebServiceSoap">
+      <soap:address location="http://172.168.1.78:8899/webservice.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebServiceSoap12" binding="tns:WebServiceSoap12">
+      <soap12:address location="http://172.168.1.78:8899/webservice.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebServiceHttpGet" binding="tns:WebServiceHttpGet">
+      <http:address location="http://172.168.1.78:8899/webservice.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebServiceHttpPost" binding="tns:WebServiceHttpPost">
+      <http:address location="http://172.168.1.78:8899/webservice.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

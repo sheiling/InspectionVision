@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="WMI01">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Par" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="WMI01Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="WMI01Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="WMI02">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Par" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="WMI02Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="WMI02Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="WMI03">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Par">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="WMI03Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="WMI03Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="WMI04">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="method" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="parameterJson" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="WMI04Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="WMI04Result">
+              <s:complexType>
+                <s:sequence>
+                  <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+                  <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="WMI05">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="method" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="parameterJson" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="WMI05Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="WMI05Result" type="s:boolean" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="WMI06">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="method" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="WMI06Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="WMI06Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="string" nillable="true" type="s:string" />
+      <s:element name="DataTable" nillable="true">
+        <s:complexType>
+          <s:sequence>
+            <s:any minOccurs="0" maxOccurs="unbounded" namespace="http://www.w3.org/2001/XMLSchema" processContents="lax" />
+            <s:any minOccurs="1" namespace="urn:schemas-microsoft-com:xml-diffgram-v1" processContents="lax" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="boolean" type="s:boolean" />
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="WMI01SoapIn">
+    <wsdl:part name="parameters" element="tns:WMI01" />
+  </wsdl:message>
+  <wsdl:message name="WMI01SoapOut">
+    <wsdl:part name="parameters" element="tns:WMI01Response" />
+  </wsdl:message>
+  <wsdl:message name="WMI02SoapIn">
+    <wsdl:part name="parameters" element="tns:WMI02" />
+  </wsdl:message>
+  <wsdl:message name="WMI02SoapOut">
+    <wsdl:part name="parameters" element="tns:WMI02Response" />
+  </wsdl:message>
+  <wsdl:message name="WMI03SoapIn">
+    <wsdl:part name="parameters" element="tns:WMI03" />
+  </wsdl:message>
+  <wsdl:message name="WMI03SoapOut">
+    <wsdl:part name="parameters" element="tns:WMI03Response" />
+  </wsdl:message>
+  <wsdl:message name="WMI04SoapIn">
+    <wsdl:part name="parameters" element="tns:WMI04" />
+  </wsdl:message>
+  <wsdl:message name="WMI04SoapOut">
+    <wsdl:part name="parameters" element="tns:WMI04Response" />
+  </wsdl:message>
+  <wsdl:message name="WMI05SoapIn">
+    <wsdl:part name="parameters" element="tns:WMI05" />
+  </wsdl:message>
+  <wsdl:message name="WMI05SoapOut">
+    <wsdl:part name="parameters" element="tns:WMI05Response" />
+  </wsdl:message>
+  <wsdl:message name="WMI06SoapIn">
+    <wsdl:part name="parameters" element="tns:WMI06" />
+  </wsdl:message>
+  <wsdl:message name="WMI06SoapOut">
+    <wsdl:part name="parameters" element="tns:WMI06Response" />
+  </wsdl:message>
+  <wsdl:message name="WMI01HttpGetIn">
+    <wsdl:part name="Par" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="WMI01HttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="WMI02HttpGetIn">
+    <wsdl:part name="Par" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="WMI02HttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="WMI04HttpGetIn">
+    <wsdl:part name="method" type="s:string" />
+    <wsdl:part name="parameterJson" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="WMI04HttpGetOut">
+    <wsdl:part name="Body" element="tns:DataTable" />
+  </wsdl:message>
+  <wsdl:message name="WMI05HttpGetIn">
+    <wsdl:part name="method" type="s:string" />
+    <wsdl:part name="parameterJson" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="WMI05HttpGetOut">
+    <wsdl:part name="Body" element="tns:boolean" />
+  </wsdl:message>
+  <wsdl:message name="WMI06HttpGetIn">
+    <wsdl:part name="method" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="WMI06HttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="WMI01HttpPostIn">
+    <wsdl:part name="Par" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="WMI01HttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="WMI02HttpPostIn">
+    <wsdl:part name="Par" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="WMI02HttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="WMI04HttpPostIn">
+    <wsdl:part name="method" type="s:string" />
+    <wsdl:part name="parameterJson" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="WMI04HttpPostOut">
+    <wsdl:part name="Body" element="tns:DataTable" />
+  </wsdl:message>
+  <wsdl:message name="WMI05HttpPostIn">
+    <wsdl:part name="method" type="s:string" />
+    <wsdl:part name="parameterJson" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="WMI05HttpPostOut">
+    <wsdl:part name="Body" element="tns:boolean" />
+  </wsdl:message>
+  <wsdl:message name="WMI06HttpPostIn">
+    <wsdl:part name="method" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="WMI06HttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:portType name="WMISoap">
+    <wsdl:operation name="WMI01">
+      <wsdl:input message="tns:WMI01SoapIn" />
+      <wsdl:output message="tns:WMI01SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="WMI02">
+      <wsdl:input message="tns:WMI02SoapIn" />
+      <wsdl:output message="tns:WMI02SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="WMI03">
+      <wsdl:input message="tns:WMI03SoapIn" />
+      <wsdl:output message="tns:WMI03SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="WMI04">
+      <wsdl:input message="tns:WMI04SoapIn" />
+      <wsdl:output message="tns:WMI04SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="WMI05">
+      <wsdl:input message="tns:WMI05SoapIn" />
+      <wsdl:output message="tns:WMI05SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="WMI06">
+      <wsdl:input message="tns:WMI06SoapIn" />
+      <wsdl:output message="tns:WMI06SoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="WMIHttpGet">
+    <wsdl:operation name="WMI01">
+      <wsdl:input message="tns:WMI01HttpGetIn" />
+      <wsdl:output message="tns:WMI01HttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="WMI02">
+      <wsdl:input message="tns:WMI02HttpGetIn" />
+      <wsdl:output message="tns:WMI02HttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="WMI04">
+      <wsdl:input message="tns:WMI04HttpGetIn" />
+      <wsdl:output message="tns:WMI04HttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="WMI05">
+      <wsdl:input message="tns:WMI05HttpGetIn" />
+      <wsdl:output message="tns:WMI05HttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="WMI06">
+      <wsdl:input message="tns:WMI06HttpGetIn" />
+      <wsdl:output message="tns:WMI06HttpGetOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="WMIHttpPost">
+    <wsdl:operation name="WMI01">
+      <wsdl:input message="tns:WMI01HttpPostIn" />
+      <wsdl:output message="tns:WMI01HttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="WMI02">
+      <wsdl:input message="tns:WMI02HttpPostIn" />
+      <wsdl:output message="tns:WMI02HttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="WMI04">
+      <wsdl:input message="tns:WMI04HttpPostIn" />
+      <wsdl:output message="tns:WMI04HttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="WMI05">
+      <wsdl:input message="tns:WMI05HttpPostIn" />
+      <wsdl:output message="tns:WMI05HttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="WMI06">
+      <wsdl:input message="tns:WMI06HttpPostIn" />
+      <wsdl:output message="tns:WMI06HttpPostOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="WMISoap" type="tns:WMISoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="WMI01">
+      <soap:operation soapAction="http://tempuri.org/WMI01" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI02">
+      <soap:operation soapAction="http://tempuri.org/WMI02" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI03">
+      <soap:operation soapAction="http://tempuri.org/WMI03" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI04">
+      <soap:operation soapAction="http://tempuri.org/WMI04" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI05">
+      <soap:operation soapAction="http://tempuri.org/WMI05" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI06">
+      <soap:operation soapAction="http://tempuri.org/WMI06" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WMISoap12" type="tns:WMISoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="WMI01">
+      <soap12:operation soapAction="http://tempuri.org/WMI01" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI02">
+      <soap12:operation soapAction="http://tempuri.org/WMI02" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI03">
+      <soap12:operation soapAction="http://tempuri.org/WMI03" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI04">
+      <soap12:operation soapAction="http://tempuri.org/WMI04" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI05">
+      <soap12:operation soapAction="http://tempuri.org/WMI05" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI06">
+      <soap12:operation soapAction="http://tempuri.org/WMI06" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WMIHttpGet" type="tns:WMIHttpGet">
+    <http:binding verb="GET" />
+    <wsdl:operation name="WMI01">
+      <http:operation location="/WMI01" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI02">
+      <http:operation location="/WMI02" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI04">
+      <http:operation location="/WMI04" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI05">
+      <http:operation location="/WMI05" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI06">
+      <http:operation location="/WMI06" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WMIHttpPost" type="tns:WMIHttpPost">
+    <http:binding verb="POST" />
+    <wsdl:operation name="WMI01">
+      <http:operation location="/WMI01" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI02">
+      <http:operation location="/WMI02" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI04">
+      <http:operation location="/WMI04" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI05">
+      <http:operation location="/WMI05" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WMI06">
+      <http:operation location="/WMI06" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="WMI">
+    <wsdl:port name="WMISoap" binding="tns:WMISoap">
+      <soap:address location="http://192.168.0.31:8088/WMI.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WMISoap12" binding="tns:WMISoap12">
+      <soap12:address location="http://192.168.0.31:8088/WMI.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WMIHttpGet" binding="tns:WMIHttpGet">
+      <http:address location="http://192.168.0.31:8088/WMI.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WMIHttpPost" binding="tns:WMIHttpPost">
+      <http:address location="http://192.168.0.31:8088/WMI.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
