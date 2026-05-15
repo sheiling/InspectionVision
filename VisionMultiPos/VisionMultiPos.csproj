@@ -1,0 +1,617 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2653803B-0B0A-4708-BF48-3F1383178163}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Yoga</RootNamespace>
+    <AssemblyName>视觉检测系统</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <TargetFrameworkProfile />
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\Bin\debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\bin\x64\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Resources\logo.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'remote|AnyCPU'">
+    <OutputPath>\\192.168.1.26\remote\data\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>..\bin\x64\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>true</Prefer32Bit>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>..\bin\x64\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'remote|x64'">
+    <OutputPath>bin\x64\remote\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'remote|x86'">
+    <OutputPath>bin\x86\remote\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevComponents.DotNetBar2, Version=12.5.0.2, Culture=neutral, PublicKeyToken=c39c3242a43eee2b, processorArchitecture=MSIL" />
+    <Reference Include="GH_MH2, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Bin\x64\GH_MH2.dll</HintPath>
+    </Reference>
+    <Reference Include="halcondotnet, Version=13.0.1.1, Culture=neutral, PublicKeyToken=4973bed59ddbf2b8, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Bin\x64\halcondotnet.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net, Version=1.2.11.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Bin\release\log4net.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="MEStest, Version=1.0.0.0, Culture=neutral, processorArchitecture=AMD64">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Bin\x64\MEStest.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Bin\x64\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI, Version=2.0.6.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Bin\x64\NPOI.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OOXML, Version=2.0.6.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Bin\x64\NPOI.OOXML.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OpenXml4Net, Version=2.0.6.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Bin\x64\NPOI.OpenXml4Net.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OpenXmlFormats, Version=2.0.6.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Bin\x64\NPOI.OpenXmlFormats.dll</HintPath>
+    </Reference>
+    <Reference Include="RestSharp, Version=105.2.3.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Bin\x64\RestSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CtrlCard\adt8940a1.cs" />
+    <Compile Include="CtrlCard\ADTCtrlCard.cs" />
+    <Compile Include="CtrlCard\AxisInfoUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CtrlCard\AxisInfoUnit.Designer.cs">
+      <DependentUpon>AxisInfoUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CtrlCard\AxisPosUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CtrlCard\AxisPosUnit.Designer.cs">
+      <DependentUpon>AxisPosUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CtrlCard\CtrlCardBase.cs" />
+    <Compile Include="CtrlCard\DetachPartParamUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CtrlCard\DetachPartParamUnit.Designer.cs">
+      <DependentUpon>DetachPartParamUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CtrlCard\gts.cs" />
+    <Compile Include="CtrlCard\GT_Card.cs" />
+    <Compile Include="CtrlCard\IOUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CtrlCard\IOUnit.Designer.cs">
+      <DependentUpon>IOUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EasyMath.cs" />
+    <Compile Include="ExcelExport.cs" />
+    <Compile Include="FileSecRetHelper.cs" />
+    <Compile Include="Frame\Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frame\Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frame\Form9pCalib.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frame\Form9pCalib.Designer.cs">
+      <DependentUpon>Form9pCalib.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frame\FormAccuracySet .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frame\FormAccuracySet .Designer.cs">
+      <DependentUpon>FormAccuracySet .cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frame\FormCalibration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frame\FormCalibration.Designer.cs">
+      <DependentUpon>FormCalibration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frame\FormInputTestPos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frame\FormInputTestPos.Designer.cs">
+      <DependentUpon>FormInputTestPos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frame\FormOffset.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frame\FormOffset.Designer.cs">
+      <DependentUpon>FormOffset.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frame\FormPLC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frame\FormPLC.Designer.cs">
+      <DependentUpon>FormPLC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frame\FormTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frame\FormTest.Designer.cs">
+      <DependentUpon>FormTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frame\frmAbout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frame\frmAbout.Designer.cs">
+      <DependentUpon>frmAbout.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frame\frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frame\frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frame\FrmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frame\frmMain.Designer.cs">
+      <DependentUpon>FrmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frame\frmRegistered.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frame\frmRegistered.Designer.cs">
+      <DependentUpon>frmRegistered.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frame\PlcTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="hq_mes.cs" />
+    <Compile Include="IniStatus.cs" />
+    <Compile Include="PLC\PanasonicPLCComm.cs" />
+    <Compile Include="PLC\PanasonicSerial.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Service References\ServiceDll\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="StatusManger.cs" />
+    <Compile Include="TCP\AsyncTcpClient.cs" />
+    <Compile Include="TCP\AsyncTcpServer.cs" />
+    <Compile Include="TCP\InovanceModbusTcp.cs" />
+    <Compile Include="Units\AutoUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Units\AutoUnit.Designer.cs">
+      <DependentUpon>AutoUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Units\CameraShow.cs" />
+    <Compile Include="Units\CCDataUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Units\CCDataUnit.Designer.cs">
+      <DependentUpon>CCDataUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Units\DockUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Units\DockUnit.Designer.cs">
+      <DependentUpon>DockUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Units\IOUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Units\IOUnit.Designer.cs">
+      <DependentUpon>IOUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Units\ShowUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Units\ShowUnit.Designer.cs">
+      <DependentUpon>ShowUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Units\SysConfigUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Units\SysConfigUnit.Designer.cs">
+      <DependentUpon>SysConfigUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Units\ToolDgv.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Units\ToolDgv.Designer.cs">
+      <DependentUpon>ToolDgv.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Units\TopInfoUnit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Units\TopInfoUnit.Designer.cs">
+      <DependentUpon>TopInfoUnit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserSetting.cs" />
+    <Compile Include="Web References\WebReference\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\wingtech\Reference.cs" />
+    <EmbeddedResource Include="CtrlCard\AxisInfoUnit.resx">
+      <DependentUpon>AxisInfoUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CtrlCard\AxisPosUnit.resx">
+      <DependentUpon>AxisPosUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CtrlCard\DetachPartParamUnit.resx">
+      <DependentUpon>DetachPartParamUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CtrlCard\IOUnit.resx">
+      <DependentUpon>IOUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frame\Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frame\Form9pCalib.resx">
+      <DependentUpon>Form9pCalib.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frame\FormAccuracySet .resx">
+      <DependentUpon>FormAccuracySet .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frame\FormCalibration.resx">
+      <DependentUpon>FormCalibration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frame\FormInputTestPos.resx">
+      <DependentUpon>FormInputTestPos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frame\FormOffset.resx">
+      <DependentUpon>FormOffset.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frame\FormPLC.resx">
+      <DependentUpon>FormPLC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frame\FormTest.resx">
+      <DependentUpon>FormTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frame\frmAbout.resx">
+      <DependentUpon>frmAbout.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frame\frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frame\FrmMain.resx">
+      <DependentUpon>FrmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frame\frmRegistered.resx">
+      <DependentUpon>frmRegistered.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Units\AutoUnit.resx">
+      <DependentUpon>AutoUnit.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Units\CCDataUnit.resx">
+      <DependentUpon>CCDataUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Units\DockUnit.resx">
+      <DependentUpon>DockUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Units\IOUnit.resx">
+      <DependentUpon>IOUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Units\ShowUnit.resx">
+      <DependentUpon>ShowUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Units\SysConfigUnit.resx">
+      <DependentUpon>SysConfigUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Units\ToolDgv.resx">
+      <DependentUpon>ToolDgv.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Units\TopInfoUnit.resx">
+      <DependentUpon>TopInfoUnit.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="ClassDiagram1.cd" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="Service References\ServiceDll\Arrays.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\ServiceDll\Ckhy.MES.CKServices.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\ServiceDll\Ckhy.MES.Entity.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\ServiceDll\service.wsdl" />
+    <None Include="Service References\ServiceDll\service.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\ServiceDll\service1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\ServiceDll\System.Collections.Generic.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\ServiceDll\System.Data.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Service References\ServiceDll\Yoga.ServiceDll.ApiResultOfArrayOfIdtrans1ton_PvscBQUt.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\ServiceDll\Yoga.ServiceDll.ApiResultOfArrayOfstringuHEDJ7Dj.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\ServiceDll\Yoga.ServiceDll.ApiResultOfstring.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\ServiceDll\Yoga.ServiceDll.CheckAdminResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\ServiceDll\Yoga.ServiceDll.CheckLoginResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\ServiceDll\Yoga.ServiceDll.CheckStopPowerResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\ServiceDll\Yoga.ServiceDll.ResultDataTable.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\ServiceDll\Yoga.ServiceDll.ResultEmergencyContact.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\ServiceDll\Yoga.ServiceDll.ResultList.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\ServiceDll\Yoga.ServiceDll.ResultWeighingParams.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\ServiceDll\Yoga.ServiceDll.SaveWeighingCheckRecordsResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\ServiceDll\Yoga.ServiceDll.SaveWeighingErroResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\ServiceDll\Yoga.ServiceDll.SetGiftBoxPackWeightResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Service References\ServiceDll\Yoga.ServiceDll.TestGetResultAndMessageResponse.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Web References\WebReference\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WebReference\webservice.wsdl" />
+    <None Include="Web References\wingtech\Reference.map" />
+    <None Include="Web References\wingtech\WMI.wsdl" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo.ico" />
+    <None Include="Resources\捷牛智能装备LOG小.png" />
+    <EmbeddedResource Include="Resources\Basler.Pylon.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Camera\Camera.csproj">
+      <Project>{aeb26555-409e-4c3d-9e96-45892f0a3cdc}</Project>
+      <Name>Camera</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common\Common.csproj">
+      <Project>{3c87bd07-1988-4c45-b7fc-efb1c59c0cc3}</Project>
+      <Name>Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ImageControl\ImageControl.csproj">
+      <Project>{38fd44d6-4d1e-422f-8435-2db7ed17beb5}</Project>
+      <Name>ImageControl</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Tools\Tools.csproj">
+      <Project>{6729b379-08b2-434b-bb8f-8b2bd694d58a}</Project>
+      <Name>Tools</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5 %28x86 和 x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\ServiceDll\configuration91.svcinfo" />
+    <None Include="Service References\ServiceDll\configuration.svcinfo" />
+    <None Include="Service References\ServiceDll\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <Content Include="HQMES.dll" />
+    <Content Include="Web References\wingtech\WMI.disco" />
+    <None Include="Web References\WebReference\webservice.disco" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="http://172.168.1.78:8899/webservice.asmx">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WebReference\</RelPath>
+      <UpdateFromURL>http://172.168.1.78:8899/webservice.asmx</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>视觉检测系统_WebReference_WebService</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadataStorage Include="Service References\ServiceDll\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

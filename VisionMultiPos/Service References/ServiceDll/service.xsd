@@ -1,0 +1,1200 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://tempuri.org/" elementFormDefault="qualified" targetNamespace="http://tempuri.org/" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import namespace="http://schemas.datacontract.org/2004/07/Ckhy.MES.CKServices" />
+  <xs:import namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+  <xs:import namespace="http://schemas.datacontract.org/2004/07/System.Collections.Generic" />
+  <xs:element name="TestConnection">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TestConnectionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="TestConnectionResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TestConnection2">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="onlyWCF" type="xs:boolean" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TestConnection2Response">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="TestConnection2Result" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TestGetResultAndMessage">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TestGetResultAndMessageResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="TestGetResultAndMessageResult" type="xs:boolean" />
+        <xs:element minOccurs="0" name="msg" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TestGetResultList">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TestGetResultListResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/Ckhy.MES.CKServices" minOccurs="0" name="TestGetResultListResult" type="q1:ResultList" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TestError">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="TestErrorResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="TestErrorResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_Steps">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="staCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_StepsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/Ckhy.MES.CKServices" minOccurs="0" name="I_StepsResult" type="q2:ResultList" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_Stations">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="OpCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_StationsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/Ckhy.MES.CKServices" minOccurs="0" name="I_StationsResult" type="q3:ResultList" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_WoInfoGet">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="WoCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_WoInfoGetResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q4="http://schemas.datacontract.org/2004/07/Ckhy.MES.CKServices" minOccurs="0" name="I_WoInfoGetResult" type="q4:ResultDataTable" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_WoSoftware">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SoftwareId" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_WoSoftwareResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q5="http://schemas.datacontract.org/2004/07/Ckhy.MES.CKServices" minOccurs="0" name="I_WoSoftwareResult" type="q5:ResultDataTable" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_WriteSN_Check">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vSn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStepCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStationCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vWoCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="visrework" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_WriteSN_CheckResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="I_WriteSN_CheckResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_UpdateSoftName">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vSn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vSoftName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vUserName" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_UpdateSoftNameResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="I_UpdateSoftNameResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_WriteSN">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vSn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStepCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStationCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vWoCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vSoftName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="visrework" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vUserName" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_WriteSNResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="I_WriteSNResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_PassStation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vSn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStepCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStationCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vUserName" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_PassStationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="I_PassStationResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_FailStation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vSn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStepCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStationCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="deFect" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_FailStationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="I_FailStationResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_RouteCheck">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vSn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStepCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStationCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_RouteCheckResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="I_RouteCheckResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_Calltest_Parameter">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vSn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Station" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Meanpower" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Phaseerror" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Frequencyerror" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Standbycurrent" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Adc" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Leakagecurrent" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Frequency" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Channel" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Rxlevel" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Rxquality" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_Calltest_ParameterResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="I_Calltest_ParameterResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_Calltest_Parameter2">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vSn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Station" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Meanpower" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Phaseerror" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Frequencyerror" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Standbycurrent" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Adc" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Leakagecurrent" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Frequency" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Channel" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Rxlevel" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Rxquality" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="adc1" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="powerCurrent" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="testResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_Calltest_Parameter2Response">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="I_Calltest_Parameter2Result" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_Calltest_Parameter4">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vSn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Station" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Meanpower" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Phaseerror" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Frequencyerror" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Standbycurrent" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Adc" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Leakagecurrent" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Frequency" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Channel" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Rxlevel" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Rxquality" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="adc1" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="powerCurrent" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="testResult" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="electricCurrent" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="adc2" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_Calltest_Parameter4Response">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="I_Calltest_Parameter4Result" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_Scard">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Sn" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_ScardResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="I_ScardResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_WoInfoForGiftBoxGetWeight">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="WoCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_WoInfoForGiftBoxGetWeightResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q6="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="I_WoInfoForGiftBoxGetWeightResult" nillable="true" type="q6:ArrayOfKeyValueOfanyTypeanyType" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_ImeiInfoGet">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Imei" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_ImeiInfoGetResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q7="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="I_ImeiInfoGetResult" nillable="true" type="q7:ArrayOfKeyValueOfanyTypeanyType" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_UpdateWipOpCodeByRcardAndOpCode">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Rcard" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_UpdateWipOpCodeByRcardAndOpCodeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="I_UpdateWipOpCodeByRcardAndOpCodeResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_GiftBoxGetWeightPass">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Sn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="WoCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="StationCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="OPCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="AnctionType" type="xs:int" />
+        <xs:element minOccurs="0" name="SnStatus" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="UserCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="GiftBoxMin" type="xs:float" />
+        <xs:element minOccurs="0" name="GiftBoxMax" type="xs:float" />
+        <xs:element minOccurs="0" name="GiftWeight" type="xs:float" />
+        <xs:element minOccurs="0" name="ReWeight" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_GiftBoxGetWeightPassResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="I_GiftBoxGetWeightPassResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_ScardForWoCode">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Sn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="WoCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="I_ScardForWoCodeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="I_ScardForWoCodeResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSMTLines">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSMTLinesResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q8="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetSMTLinesResult" nillable="true" type="q8:ArrayOfstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPathCountByLineCode">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="lineCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPathCountByLineCodeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetPathCountByLineCodeResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetABforSmtWipStayOverTime">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="snArray" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetABforSmtWipStayOverTimeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetABforSmtWipStayOverTimeResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetABforSolderReuseOverTime">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="lineCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="upn" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetABforSolderReuseOverTimeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetABforSolderReuseOverTimeResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckMaterialStatus">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="line" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckMaterialStatusResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CheckMaterialStatusResult" type="xs:boolean" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetStopTime">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="panme" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetStopTimeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetStopTimeResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckAdmin">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="user" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="password" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckAdminResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CheckAdminResult" type="xs:boolean" />
+        <xs:element minOccurs="0" name="msg" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckStopPower">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="userName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pwd" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="mGroup" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckStopPowerResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CheckStopPowerResult" type="xs:boolean" />
+        <xs:element minOccurs="0" name="msg" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckLogin">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="userName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="password" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="station" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckLoginResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CheckLoginResult" type="xs:boolean" />
+        <xs:element xmlns:q9="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="userGroup" nillable="true" type="q9:ArrayOfstring" />
+        <xs:element minOccurs="0" name="msg" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckProPlan">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="woCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="lineCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckProPlanResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CheckProPlanResult" type="xs:boolean" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckProPlan2">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="woCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="stationCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckProPlan2Response">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CheckProPlan2Result" type="xs:boolean" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetEmergencyContact">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetEmergencyContactResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q10="http://schemas.datacontract.org/2004/07/Ckhy.MES.CKServices" minOccurs="0" name="GetEmergencyContactResult" type="q10:ResultEmergencyContact" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGiftBoxWeighingParams">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGiftBoxWeighingParamsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q11="http://schemas.datacontract.org/2004/07/Ckhy.MES.CKServices" minOccurs="0" name="GetGiftBoxWeighingParamsResult" type="q11:ResultWeighingParams" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGiftBoxWeighingParamsForItem">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="woCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGiftBoxWeighingParamsForItemResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q12="http://schemas.datacontract.org/2004/07/Ckhy.MES.CKServices" minOccurs="0" name="GetGiftBoxWeighingParamsForItemResult" type="q12:ResultWeighingParams" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckSnInWo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="woCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="sn" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckSnInWoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CheckSnInWoResult" type="xs:boolean" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SetGiftBoxPackWeight">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="itemCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="avgWeight" type="xs:int" />
+        <xs:element minOccurs="0" name="muser" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SetGiftBoxPackWeightResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SetGiftBoxPackWeightResult" type="xs:boolean" />
+        <xs:element minOccurs="0" name="msg" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveWeighingCheckRecords">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="weighingType" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="woCode" nillable="true" type="xs:string" />
+        <xs:element xmlns:q13="http://schemas.datacontract.org/2004/07/System.Collections.Generic" minOccurs="0" name="data" nillable="true" type="q13:ArrayOfKeyValuePairOfstringfloat" />
+        <xs:element minOccurs="0" name="muser" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveWeighingCheckRecordsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveWeighingCheckRecordsResult" type="xs:boolean" />
+        <xs:element minOccurs="0" name="msg" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveWeighingErro">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="weighingType" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="woCode" nillable="true" type="xs:string" />
+        <xs:element xmlns:q14="http://schemas.datacontract.org/2004/07/System.Collections.Generic" minOccurs="0" name="data" nillable="true" type="q14:ArrayOfKeyValuePairOfstringfloat" />
+        <xs:element minOccurs="0" name="muser" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="error" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="max" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveWeighingErroResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveWeighingErroResult" type="xs:boolean" />
+        <xs:element minOccurs="0" name="msg" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="VerificationImeiGetImeiInfo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="imei" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="msg" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="VerificationImeiGetImeiInfoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="VerificationImeiGetImeiInfoResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="NetWorkKeyPutIn">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="json" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="upn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="user" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="msg" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="NetWorkKeyPutInResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="NetWorkKeyPutInResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="NetWorkKeyRePutIn">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="json" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="upn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="user" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="msg" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="NetWorkKeyRePutInResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="NetWorkKeyRePutInResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="NetWorkKeyPutOut">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="json" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="upn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="woCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="user" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="msg" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="NetWorkKeyPutOutResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="NetWorkKeyPutOutResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CalibrationParameter2">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="rcard" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="opCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="station" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="band" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="bachArfcn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pcl" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="minPower" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="maxPower" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="power" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="result" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="testid" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CalibrationParameter2Response">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CalibrationParameter2Result" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GPSDataUpload">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="rcard" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="station" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="cnr" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="testFlag" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GPSDataUploadResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GPSDataUploadResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GPSWIFIDataUpload">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="rcard" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="station" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="cnr" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="testFlag" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="txPower" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GPSWIFIDataUploadResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GPSWIFIDataUploadResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWoInfo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vWoCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStationCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWoInfoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetWoInfoResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWoInfo2">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vWoCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStationCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWoInfo2Response">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetWoInfo2Result" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSoftwareInfo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vSoftwareID" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSoftwareInfoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetSoftwareInfoResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="WriteSnCheck">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vSn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStepCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStationCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vWoCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="visrework" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="WriteSnCheckResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="WriteSnCheckResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="WriteSnAndTestFail">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vSn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStepCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStationCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vWoCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vSoftName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vEcgCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vEctCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vEcCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="visrework" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vUserName" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="WriteSnAndTestFailResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="WriteSnAndTestFailResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="WriteImeiCheckAndPass">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vPcbSn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStepCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStationCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vWoCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="WriteImeiCheckAndPassResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="WriteImeiCheckAndPassResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AssyRouteCheck2">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vSn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStepCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStationCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vWoCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AssyRouteCheck2Response">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AssyRouteCheck2Result" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="WriteImeiGetImeiInfo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vSn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vWoCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="WriteImeiGetImeiInfoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="WriteImeiGetImeiInfoResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="WriteImeiPass">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vPcbSn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vIMEI" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStepCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vStationCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="WriteImeiPassResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="WriteImeiPassResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ReWriteImeiRecord">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vIMEI" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vSign" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vUserName" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ReWriteImeiRecordResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ReWriteImeiRecordResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="PrintPanelPcbCheck">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vPanelOrPcbSn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vSnType" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vPrintType" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="PrintPanelPcbCheckResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="PrintPanelPcbCheckResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="PrintPanelPcbUpdate">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vPanelOrPcbSn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vSnType" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="PrintPanelPcbUpdateResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="PrintPanelPcbUpdateResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="VerificationImeiGetImeiInfo2">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="imei" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="VerificationImeiGetImeiInfo2Response">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="VerificationImeiGetImeiInfo2Result" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpLoadWriteImeiInfo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="json" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpLoadWriteImeiInfoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpLoadWriteImeiInfoResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAsusOrderInfo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="sn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="type" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAsusOrderInfoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetAsusOrderInfoResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBatteryPressingCount">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="batterySn" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBatteryPressingCountResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetBatteryPressingCountResult" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAttachNameList">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="wocode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAttachNameListResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q15="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetAttachNameListResult" nillable="true" type="q15:ArrayOfstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAttachName">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="rcard" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="attachName" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAttachNameResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetAttachNameResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UploadPower">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="imei" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="power" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="maxPower" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="minPower" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="woCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UploadPowerResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UploadPowerResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="QueryIdtrans1tonInOnePanelByRcard">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="rcard" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="QueryIdtrans1tonInOnePanelByRcardResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q16="http://schemas.datacontract.org/2004/07/Ckhy.MES.CKServices" minOccurs="0" name="QueryIdtrans1tonInOnePanelByRcardResult" type="q16:ApiResultOfArrayOfIdtrans1ton_PvscBQUt" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBigBoardNos">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q17="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="rcardLst" nillable="true" type="q17:ArrayOfstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBigBoardNosResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q18="http://schemas.datacontract.org/2004/07/Ckhy.MES.CKServices" minOccurs="0" name="GetBigBoardNosResult" type="q18:ApiResultOfArrayOfstringuHEDJ7Dj" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckSpiProcessPassed">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q19="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="roscardLst" nillable="true" type="q19:ArrayOfstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckSpiProcessPassedResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q20="http://schemas.datacontract.org/2004/07/Ckhy.MES.CKServices" minOccurs="0" name="CheckSpiProcessPassedResult" type="q20:ApiResultOfstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UploadAttach">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="sn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="opCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="stationCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="attachName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="attachId" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UploadAttachResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UploadAttachResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UploadAttachList">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="sn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="opCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="stationCode" nillable="true" type="xs:string" />
+        <xs:element xmlns:q21="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="attachNameList" nillable="true" type="q21:ArrayOfstring" />
+        <xs:element xmlns:q22="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="attachIdList" nillable="true" type="q22:ArrayOfstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UploadAttachListResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UploadAttachListResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWoAttach">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="woCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="opCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWoAttachResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q23="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetWoAttachResult" nillable="true" type="q23:ArrayOfstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

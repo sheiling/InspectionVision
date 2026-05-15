@@ -1,0 +1,99 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Yoga.Tools.AreaJudgment
+{
+    public enum UseType
+    {
+        面积=0,
+        长度=1,
+        宽度 =2,
+    }
+    [Serializable]
+    public class BlobParam
+    {
+        public int id;
+        private UseType usetype= UseType.面积;//
+        private int imgchannel=0;//
+        private string thename = "";//
+
+        public double trainval;//
+        private double val;//
+        private double min;//
+        private double max=-1;//
+        public double minarea;
+        public double thresmin;//
+        public double thresmax;//
+        public int opencircle;//
+        public int closecircle;//
+
+
+        private bool isReverseJudgement;//是否反向判断
+        [NonSerialized]
+        public bool isOk;
+        public BlobParam(int id)
+        {
+            this.id = id;
+            usetype = UseType.面积;
+            thresmin = 100;
+            thresmax = 255;
+            minarea = 10;
+            opencircle = 0;
+            closecircle = 0;
+        }
+
+        public int Num
+        {
+            get { return id; }
+            protected set { id = value; }
+        }
+
+        [Browsable(false)]
+        public double Trainval
+        {
+            get { return trainval; }
+            protected set { trainval = value; }
+        }
+
+        public double Value
+        {
+            get { return val; }
+            set { val = value; }
+        }
+        public double Min
+        {
+            get { return min; }
+            set { min = value; }
+        }
+        public double Max
+        {
+            get { return max; }
+            set { max = value; }
+        }
+        public bool Invert
+        {
+            get { return isReverseJudgement; }
+            set { isReverseJudgement = value;}
+        }
+        public string Name
+        {
+            get { return thename; }
+            set { thename = value; }
+        }
+        public bool IsOK
+        {
+            get
+            {
+                return isOk;
+            }
+            protected  set
+            {
+                isOk = value;
+            }
+        }
+    }
+}

@@ -1,0 +1,1445 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="CKServices" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsp:Policy wsu:Id="NetTcpBinding_ICKServices_policy">
+    <wsp:ExactlyOne>
+      <wsp:All>
+        <msb:BinaryEncoding xmlns:msb="http://schemas.microsoft.com/ws/06/2004/mspolicy/netbinary1">
+        </msb:BinaryEncoding>
+        <wsaw:UsingAddressing>
+        </wsaw:UsingAddressing>
+      </wsp:All>
+    </wsp:ExactlyOne>
+  </wsp:Policy>
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import namespace="http://tempuri.org/" />
+      <xsd:import namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import namespace="http://schemas.datacontract.org/2004/07/Ckhy.MES.CKServices" />
+      <xsd:import namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+      <xsd:import namespace="http://schemas.datacontract.org/2004/07/System.Data" />
+      <xsd:import namespace="http://schemas.datacontract.org/2004/07/Ckhy.MES.Entity" />
+      <xsd:import namespace="http://schemas.datacontract.org/2004/07/System.Collections.Generic" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="ICKServices_TestConnection_InputMessage">
+    <wsdl:part name="parameters" element="tns:TestConnection" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_TestConnection_OutputMessage">
+    <wsdl:part name="parameters" element="tns:TestConnectionResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_TestConnection2_InputMessage">
+    <wsdl:part name="parameters" element="tns:TestConnection2" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_TestConnection2_OutputMessage">
+    <wsdl:part name="parameters" element="tns:TestConnection2Response" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_TestGetResultAndMessage_InputMessage">
+    <wsdl:part name="parameters" element="tns:TestGetResultAndMessage" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_TestGetResultAndMessage_OutputMessage">
+    <wsdl:part name="parameters" element="tns:TestGetResultAndMessageResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_TestGetResultList_InputMessage">
+    <wsdl:part name="parameters" element="tns:TestGetResultList" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_TestGetResultList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:TestGetResultListResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_TestError_InputMessage">
+    <wsdl:part name="parameters" element="tns:TestError" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_TestError_OutputMessage">
+    <wsdl:part name="parameters" element="tns:TestErrorResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_Steps_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_Steps" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_Steps_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_StepsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_Stations_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_Stations" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_Stations_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_StationsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_WoInfoGet_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_WoInfoGet" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_WoInfoGet_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_WoInfoGetResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_WoSoftware_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_WoSoftware" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_WoSoftware_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_WoSoftwareResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_WriteSN_Check_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_WriteSN_Check" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_WriteSN_Check_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_WriteSN_CheckResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_UpdateSoftName_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_UpdateSoftName" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_UpdateSoftName_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_UpdateSoftNameResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_WriteSN_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_WriteSN" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_WriteSN_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_WriteSNResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_PassStation_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_PassStation" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_PassStation_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_PassStationResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_FailStation_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_FailStation" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_FailStation_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_FailStationResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_RouteCheck_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_RouteCheck" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_RouteCheck_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_RouteCheckResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_Calltest_Parameter_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_Calltest_Parameter" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_Calltest_Parameter_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_Calltest_ParameterResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_Calltest_Parameter2_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_Calltest_Parameter2" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_Calltest_Parameter2_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_Calltest_Parameter2Response" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_Calltest_Parameter4_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_Calltest_Parameter4" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_Calltest_Parameter4_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_Calltest_Parameter4Response" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_Scard_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_Scard" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_Scard_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_ScardResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_WoInfoForGiftBoxGetWeight_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_WoInfoForGiftBoxGetWeight" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_WoInfoForGiftBoxGetWeight_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_WoInfoForGiftBoxGetWeightResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_ImeiInfoGet_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_ImeiInfoGet" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_ImeiInfoGet_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_ImeiInfoGetResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_UpdateWipOpCodeByRcardAndOpCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_UpdateWipOpCodeByRcardAndOpCode" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_UpdateWipOpCodeByRcardAndOpCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_UpdateWipOpCodeByRcardAndOpCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_GiftBoxGetWeightPass_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_GiftBoxGetWeightPass" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_GiftBoxGetWeightPass_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_GiftBoxGetWeightPassResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_ScardForWoCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:I_ScardForWoCode" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_I_ScardForWoCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:I_ScardForWoCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetSMTLines_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetSMTLines" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetSMTLines_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetSMTLinesResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetPathCountByLineCode_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPathCountByLineCode" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetPathCountByLineCode_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPathCountByLineCodeResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetABforSmtWipStayOverTime_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetABforSmtWipStayOverTime" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetABforSmtWipStayOverTime_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetABforSmtWipStayOverTimeResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetABforSolderReuseOverTime_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetABforSolderReuseOverTime" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetABforSolderReuseOverTime_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetABforSolderReuseOverTimeResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CheckMaterialStatus_InputMessage">
+    <wsdl:part name="parameters" element="tns:CheckMaterialStatus" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CheckMaterialStatus_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CheckMaterialStatusResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetStopTime_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetStopTime" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetStopTime_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetStopTimeResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CheckAdmin_InputMessage">
+    <wsdl:part name="parameters" element="tns:CheckAdmin" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CheckAdmin_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CheckAdminResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CheckStopPower_InputMessage">
+    <wsdl:part name="parameters" element="tns:CheckStopPower" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CheckStopPower_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CheckStopPowerResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CheckLogin_InputMessage">
+    <wsdl:part name="parameters" element="tns:CheckLogin" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CheckLogin_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CheckLoginResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CheckProPlan_InputMessage">
+    <wsdl:part name="parameters" element="tns:CheckProPlan" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CheckProPlan_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CheckProPlanResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CheckProPlan2_InputMessage">
+    <wsdl:part name="parameters" element="tns:CheckProPlan2" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CheckProPlan2_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CheckProPlan2Response" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetEmergencyContact_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetEmergencyContact" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetEmergencyContact_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetEmergencyContactResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetGiftBoxWeighingParams_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetGiftBoxWeighingParams" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetGiftBoxWeighingParams_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetGiftBoxWeighingParamsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetGiftBoxWeighingParamsForItem_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetGiftBoxWeighingParamsForItem" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetGiftBoxWeighingParamsForItem_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetGiftBoxWeighingParamsForItemResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CheckSnInWo_InputMessage">
+    <wsdl:part name="parameters" element="tns:CheckSnInWo" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CheckSnInWo_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CheckSnInWoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_SetGiftBoxPackWeight_InputMessage">
+    <wsdl:part name="parameters" element="tns:SetGiftBoxPackWeight" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_SetGiftBoxPackWeight_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SetGiftBoxPackWeightResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_SaveWeighingCheckRecords_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveWeighingCheckRecords" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_SaveWeighingCheckRecords_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveWeighingCheckRecordsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_SaveWeighingErro_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveWeighingErro" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_SaveWeighingErro_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveWeighingErroResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_VerificationImeiGetImeiInfo_InputMessage">
+    <wsdl:part name="parameters" element="tns:VerificationImeiGetImeiInfo" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_VerificationImeiGetImeiInfo_OutputMessage">
+    <wsdl:part name="parameters" element="tns:VerificationImeiGetImeiInfoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_NetWorkKeyPutIn_InputMessage">
+    <wsdl:part name="parameters" element="tns:NetWorkKeyPutIn" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_NetWorkKeyPutIn_OutputMessage">
+    <wsdl:part name="parameters" element="tns:NetWorkKeyPutInResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_NetWorkKeyRePutIn_InputMessage">
+    <wsdl:part name="parameters" element="tns:NetWorkKeyRePutIn" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_NetWorkKeyRePutIn_OutputMessage">
+    <wsdl:part name="parameters" element="tns:NetWorkKeyRePutInResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_NetWorkKeyPutOut_InputMessage">
+    <wsdl:part name="parameters" element="tns:NetWorkKeyPutOut" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_NetWorkKeyPutOut_OutputMessage">
+    <wsdl:part name="parameters" element="tns:NetWorkKeyPutOutResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CalibrationParameter2_InputMessage">
+    <wsdl:part name="parameters" element="tns:CalibrationParameter2" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CalibrationParameter2_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CalibrationParameter2Response" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GPSDataUpload_InputMessage">
+    <wsdl:part name="parameters" element="tns:GPSDataUpload" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GPSDataUpload_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GPSDataUploadResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GPSWIFIDataUpload_InputMessage">
+    <wsdl:part name="parameters" element="tns:GPSWIFIDataUpload" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GPSWIFIDataUpload_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GPSWIFIDataUploadResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetWoInfo_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetWoInfo" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetWoInfo_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetWoInfoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetWoInfo2_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetWoInfo2" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetWoInfo2_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetWoInfo2Response" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetSoftwareInfo_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetSoftwareInfo" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetSoftwareInfo_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetSoftwareInfoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_WriteSnCheck_InputMessage">
+    <wsdl:part name="parameters" element="tns:WriteSnCheck" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_WriteSnCheck_OutputMessage">
+    <wsdl:part name="parameters" element="tns:WriteSnCheckResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_WriteSnAndTestFail_InputMessage">
+    <wsdl:part name="parameters" element="tns:WriteSnAndTestFail" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_WriteSnAndTestFail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:WriteSnAndTestFailResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_WriteImeiCheckAndPass_InputMessage">
+    <wsdl:part name="parameters" element="tns:WriteImeiCheckAndPass" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_WriteImeiCheckAndPass_OutputMessage">
+    <wsdl:part name="parameters" element="tns:WriteImeiCheckAndPassResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_AssyRouteCheck2_InputMessage">
+    <wsdl:part name="parameters" element="tns:AssyRouteCheck2" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_AssyRouteCheck2_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AssyRouteCheck2Response" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_WriteImeiGetImeiInfo_InputMessage">
+    <wsdl:part name="parameters" element="tns:WriteImeiGetImeiInfo" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_WriteImeiGetImeiInfo_OutputMessage">
+    <wsdl:part name="parameters" element="tns:WriteImeiGetImeiInfoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_WriteImeiPass_InputMessage">
+    <wsdl:part name="parameters" element="tns:WriteImeiPass" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_WriteImeiPass_OutputMessage">
+    <wsdl:part name="parameters" element="tns:WriteImeiPassResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_ReWriteImeiRecord_InputMessage">
+    <wsdl:part name="parameters" element="tns:ReWriteImeiRecord" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_ReWriteImeiRecord_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ReWriteImeiRecordResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_PrintPanelPcbCheck_InputMessage">
+    <wsdl:part name="parameters" element="tns:PrintPanelPcbCheck" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_PrintPanelPcbCheck_OutputMessage">
+    <wsdl:part name="parameters" element="tns:PrintPanelPcbCheckResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_PrintPanelPcbUpdate_InputMessage">
+    <wsdl:part name="parameters" element="tns:PrintPanelPcbUpdate" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_PrintPanelPcbUpdate_OutputMessage">
+    <wsdl:part name="parameters" element="tns:PrintPanelPcbUpdateResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_VerificationImeiGetImeiInfo2_InputMessage">
+    <wsdl:part name="parameters" element="tns:VerificationImeiGetImeiInfo2" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_VerificationImeiGetImeiInfo2_OutputMessage">
+    <wsdl:part name="parameters" element="tns:VerificationImeiGetImeiInfo2Response" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_UpLoadWriteImeiInfo_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpLoadWriteImeiInfo" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_UpLoadWriteImeiInfo_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpLoadWriteImeiInfoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetAsusOrderInfo_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAsusOrderInfo" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetAsusOrderInfo_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAsusOrderInfoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetBatteryPressingCount_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetBatteryPressingCount" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetBatteryPressingCount_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetBatteryPressingCountResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetAttachNameList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAttachNameList" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetAttachNameList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAttachNameListResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetAttachName_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAttachName" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetAttachName_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAttachNameResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_UploadPower_InputMessage">
+    <wsdl:part name="parameters" element="tns:UploadPower" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_UploadPower_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UploadPowerResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_QueryIdtrans1tonInOnePanelByRcard_InputMessage">
+    <wsdl:part name="parameters" element="tns:QueryIdtrans1tonInOnePanelByRcard" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_QueryIdtrans1tonInOnePanelByRcard_OutputMessage">
+    <wsdl:part name="parameters" element="tns:QueryIdtrans1tonInOnePanelByRcardResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetBigBoardNos_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetBigBoardNos" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetBigBoardNos_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetBigBoardNosResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CheckSpiProcessPassed_InputMessage">
+    <wsdl:part name="parameters" element="tns:CheckSpiProcessPassed" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_CheckSpiProcessPassed_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CheckSpiProcessPassedResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_UploadAttach_InputMessage">
+    <wsdl:part name="parameters" element="tns:UploadAttach" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_UploadAttach_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UploadAttachResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_UploadAttachList_InputMessage">
+    <wsdl:part name="parameters" element="tns:UploadAttachList" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_UploadAttachList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UploadAttachListResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetWoAttach_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetWoAttach" />
+  </wsdl:message>
+  <wsdl:message name="ICKServices_GetWoAttach_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetWoAttachResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ICKServices">
+    <wsdl:operation name="TestConnection">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/TestConnection" message="tns:ICKServices_TestConnection_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/TestConnectionResponse" message="tns:ICKServices_TestConnection_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="TestConnection2">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/TestConnection2" message="tns:ICKServices_TestConnection2_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/TestConnection2Response" message="tns:ICKServices_TestConnection2_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="TestGetResultAndMessage">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/TestGetResultAndMessage" message="tns:ICKServices_TestGetResultAndMessage_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/TestGetResultAndMessageResponse" message="tns:ICKServices_TestGetResultAndMessage_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="TestGetResultList">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/TestGetResultList" message="tns:ICKServices_TestGetResultList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/TestGetResultListResponse" message="tns:ICKServices_TestGetResultList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="TestError">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/TestError" message="tns:ICKServices_TestError_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/TestErrorResponse" message="tns:ICKServices_TestError_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_Steps">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_Steps" message="tns:ICKServices_I_Steps_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_StepsResponse" message="tns:ICKServices_I_Steps_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_Stations">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_Stations" message="tns:ICKServices_I_Stations_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_StationsResponse" message="tns:ICKServices_I_Stations_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_WoInfoGet">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_WoInfoGet" message="tns:ICKServices_I_WoInfoGet_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_WoInfoGetResponse" message="tns:ICKServices_I_WoInfoGet_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_WoSoftware">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_WoSoftware" message="tns:ICKServices_I_WoSoftware_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_WoSoftwareResponse" message="tns:ICKServices_I_WoSoftware_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_WriteSN_Check">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_WriteSN_Check" message="tns:ICKServices_I_WriteSN_Check_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_WriteSN_CheckResponse" message="tns:ICKServices_I_WriteSN_Check_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_UpdateSoftName">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_UpdateSoftName" message="tns:ICKServices_I_UpdateSoftName_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_UpdateSoftNameResponse" message="tns:ICKServices_I_UpdateSoftName_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_WriteSN">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_WriteSN" message="tns:ICKServices_I_WriteSN_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_WriteSNResponse" message="tns:ICKServices_I_WriteSN_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_PassStation">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_PassStation" message="tns:ICKServices_I_PassStation_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_PassStationResponse" message="tns:ICKServices_I_PassStation_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_FailStation">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_FailStation" message="tns:ICKServices_I_FailStation_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_FailStationResponse" message="tns:ICKServices_I_FailStation_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_RouteCheck">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_RouteCheck" message="tns:ICKServices_I_RouteCheck_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_RouteCheckResponse" message="tns:ICKServices_I_RouteCheck_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_Calltest_Parameter">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_Calltest_Parameter" message="tns:ICKServices_I_Calltest_Parameter_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_Calltest_ParameterResponse" message="tns:ICKServices_I_Calltest_Parameter_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_Calltest_Parameter2">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_Calltest_Parameter2" message="tns:ICKServices_I_Calltest_Parameter2_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_Calltest_Parameter2Response" message="tns:ICKServices_I_Calltest_Parameter2_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_Calltest_Parameter4">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_Calltest_Parameter4" message="tns:ICKServices_I_Calltest_Parameter4_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_Calltest_Parameter4Response" message="tns:ICKServices_I_Calltest_Parameter4_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_Scard">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_Scard" message="tns:ICKServices_I_Scard_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_ScardResponse" message="tns:ICKServices_I_Scard_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_WoInfoForGiftBoxGetWeight">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_WoInfoForGiftBoxGetWeight" message="tns:ICKServices_I_WoInfoForGiftBoxGetWeight_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_WoInfoForGiftBoxGetWeightResponse" message="tns:ICKServices_I_WoInfoForGiftBoxGetWeight_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_ImeiInfoGet">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_ImeiInfoGet" message="tns:ICKServices_I_ImeiInfoGet_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_ImeiInfoGetResponse" message="tns:ICKServices_I_ImeiInfoGet_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_UpdateWipOpCodeByRcardAndOpCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_UpdateWipOpCodeByRcardAndOpCode" message="tns:ICKServices_I_UpdateWipOpCodeByRcardAndOpCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_UpdateWipOpCodeByRcardAndOpCodeResponse" message="tns:ICKServices_I_UpdateWipOpCodeByRcardAndOpCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_GiftBoxGetWeightPass">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_GiftBoxGetWeightPass" message="tns:ICKServices_I_GiftBoxGetWeightPass_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_GiftBoxGetWeightPassResponse" message="tns:ICKServices_I_GiftBoxGetWeightPass_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="I_ScardForWoCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/I_ScardForWoCode" message="tns:ICKServices_I_ScardForWoCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/I_ScardForWoCodeResponse" message="tns:ICKServices_I_ScardForWoCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSMTLines">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GetSMTLines" message="tns:ICKServices_GetSMTLines_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GetSMTLinesResponse" message="tns:ICKServices_GetSMTLines_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPathCountByLineCode">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GetPathCountByLineCode" message="tns:ICKServices_GetPathCountByLineCode_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GetPathCountByLineCodeResponse" message="tns:ICKServices_GetPathCountByLineCode_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetABforSmtWipStayOverTime">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GetABforSmtWipStayOverTime" message="tns:ICKServices_GetABforSmtWipStayOverTime_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GetABforSmtWipStayOverTimeResponse" message="tns:ICKServices_GetABforSmtWipStayOverTime_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetABforSolderReuseOverTime">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GetABforSolderReuseOverTime" message="tns:ICKServices_GetABforSolderReuseOverTime_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GetABforSolderReuseOverTimeResponse" message="tns:ICKServices_GetABforSolderReuseOverTime_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CheckMaterialStatus">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/CheckMaterialStatus" message="tns:ICKServices_CheckMaterialStatus_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/CheckMaterialStatusResponse" message="tns:ICKServices_CheckMaterialStatus_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStopTime">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GetStopTime" message="tns:ICKServices_GetStopTime_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GetStopTimeResponse" message="tns:ICKServices_GetStopTime_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CheckAdmin">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/CheckAdmin" message="tns:ICKServices_CheckAdmin_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/CheckAdminResponse" message="tns:ICKServices_CheckAdmin_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CheckStopPower">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/CheckStopPower" message="tns:ICKServices_CheckStopPower_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/CheckStopPowerResponse" message="tns:ICKServices_CheckStopPower_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CheckLogin">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/CheckLogin" message="tns:ICKServices_CheckLogin_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/CheckLoginResponse" message="tns:ICKServices_CheckLogin_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CheckProPlan">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/CheckProPlan" message="tns:ICKServices_CheckProPlan_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/CheckProPlanResponse" message="tns:ICKServices_CheckProPlan_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CheckProPlan2">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/CheckProPlan2" message="tns:ICKServices_CheckProPlan2_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/CheckProPlan2Response" message="tns:ICKServices_CheckProPlan2_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetEmergencyContact">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GetEmergencyContact" message="tns:ICKServices_GetEmergencyContact_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GetEmergencyContactResponse" message="tns:ICKServices_GetEmergencyContact_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetGiftBoxWeighingParams">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GetGiftBoxWeighingParams" message="tns:ICKServices_GetGiftBoxWeighingParams_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GetGiftBoxWeighingParamsResponse" message="tns:ICKServices_GetGiftBoxWeighingParams_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetGiftBoxWeighingParamsForItem">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GetGiftBoxWeighingParamsForItem" message="tns:ICKServices_GetGiftBoxWeighingParamsForItem_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GetGiftBoxWeighingParamsForItemResponse" message="tns:ICKServices_GetGiftBoxWeighingParamsForItem_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CheckSnInWo">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/CheckSnInWo" message="tns:ICKServices_CheckSnInWo_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/CheckSnInWoResponse" message="tns:ICKServices_CheckSnInWo_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SetGiftBoxPackWeight">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/SetGiftBoxPackWeight" message="tns:ICKServices_SetGiftBoxPackWeight_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/SetGiftBoxPackWeightResponse" message="tns:ICKServices_SetGiftBoxPackWeight_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveWeighingCheckRecords">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/SaveWeighingCheckRecords" message="tns:ICKServices_SaveWeighingCheckRecords_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/SaveWeighingCheckRecordsResponse" message="tns:ICKServices_SaveWeighingCheckRecords_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveWeighingErro">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/SaveWeighingErro" message="tns:ICKServices_SaveWeighingErro_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/SaveWeighingErroResponse" message="tns:ICKServices_SaveWeighingErro_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="VerificationImeiGetImeiInfo">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/VerificationImeiGetImeiInfo" message="tns:ICKServices_VerificationImeiGetImeiInfo_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/VerificationImeiGetImeiInfoResponse" message="tns:ICKServices_VerificationImeiGetImeiInfo_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="NetWorkKeyPutIn">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/NetWorkKeyPutIn" message="tns:ICKServices_NetWorkKeyPutIn_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/NetWorkKeyPutInResponse" message="tns:ICKServices_NetWorkKeyPutIn_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="NetWorkKeyRePutIn">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/NetWorkKeyRePutIn" message="tns:ICKServices_NetWorkKeyRePutIn_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/NetWorkKeyRePutInResponse" message="tns:ICKServices_NetWorkKeyRePutIn_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="NetWorkKeyPutOut">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/NetWorkKeyPutOut" message="tns:ICKServices_NetWorkKeyPutOut_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/NetWorkKeyPutOutResponse" message="tns:ICKServices_NetWorkKeyPutOut_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CalibrationParameter2">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/CalibrationParameter2" message="tns:ICKServices_CalibrationParameter2_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/CalibrationParameter2Response" message="tns:ICKServices_CalibrationParameter2_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GPSDataUpload">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GPSDataUpload" message="tns:ICKServices_GPSDataUpload_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GPSDataUploadResponse" message="tns:ICKServices_GPSDataUpload_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GPSWIFIDataUpload">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GPSWIFIDataUpload" message="tns:ICKServices_GPSWIFIDataUpload_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GPSWIFIDataUploadResponse" message="tns:ICKServices_GPSWIFIDataUpload_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetWoInfo">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GetWoInfo" message="tns:ICKServices_GetWoInfo_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GetWoInfoResponse" message="tns:ICKServices_GetWoInfo_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetWoInfo2">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GetWoInfo2" message="tns:ICKServices_GetWoInfo2_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GetWoInfo2Response" message="tns:ICKServices_GetWoInfo2_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSoftwareInfo">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GetSoftwareInfo" message="tns:ICKServices_GetSoftwareInfo_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GetSoftwareInfoResponse" message="tns:ICKServices_GetSoftwareInfo_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="WriteSnCheck">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/WriteSnCheck" message="tns:ICKServices_WriteSnCheck_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/WriteSnCheckResponse" message="tns:ICKServices_WriteSnCheck_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="WriteSnAndTestFail">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/WriteSnAndTestFail" message="tns:ICKServices_WriteSnAndTestFail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/WriteSnAndTestFailResponse" message="tns:ICKServices_WriteSnAndTestFail_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="WriteImeiCheckAndPass">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/WriteImeiCheckAndPass" message="tns:ICKServices_WriteImeiCheckAndPass_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/WriteImeiCheckAndPassResponse" message="tns:ICKServices_WriteImeiCheckAndPass_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AssyRouteCheck2">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/AssyRouteCheck2" message="tns:ICKServices_AssyRouteCheck2_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/AssyRouteCheck2Response" message="tns:ICKServices_AssyRouteCheck2_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="WriteImeiGetImeiInfo">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/WriteImeiGetImeiInfo" message="tns:ICKServices_WriteImeiGetImeiInfo_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/WriteImeiGetImeiInfoResponse" message="tns:ICKServices_WriteImeiGetImeiInfo_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="WriteImeiPass">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/WriteImeiPass" message="tns:ICKServices_WriteImeiPass_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/WriteImeiPassResponse" message="tns:ICKServices_WriteImeiPass_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ReWriteImeiRecord">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/ReWriteImeiRecord" message="tns:ICKServices_ReWriteImeiRecord_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/ReWriteImeiRecordResponse" message="tns:ICKServices_ReWriteImeiRecord_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="PrintPanelPcbCheck">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/PrintPanelPcbCheck" message="tns:ICKServices_PrintPanelPcbCheck_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/PrintPanelPcbCheckResponse" message="tns:ICKServices_PrintPanelPcbCheck_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="PrintPanelPcbUpdate">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/PrintPanelPcbUpdate" message="tns:ICKServices_PrintPanelPcbUpdate_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/PrintPanelPcbUpdateResponse" message="tns:ICKServices_PrintPanelPcbUpdate_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="VerificationImeiGetImeiInfo2">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/VerificationImeiGetImeiInfo2" message="tns:ICKServices_VerificationImeiGetImeiInfo2_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/VerificationImeiGetImeiInfo2Response" message="tns:ICKServices_VerificationImeiGetImeiInfo2_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpLoadWriteImeiInfo">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/UpLoadWriteImeiInfo" message="tns:ICKServices_UpLoadWriteImeiInfo_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/UpLoadWriteImeiInfoResponse" message="tns:ICKServices_UpLoadWriteImeiInfo_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAsusOrderInfo">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GetAsusOrderInfo" message="tns:ICKServices_GetAsusOrderInfo_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GetAsusOrderInfoResponse" message="tns:ICKServices_GetAsusOrderInfo_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetBatteryPressingCount">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GetBatteryPressingCount" message="tns:ICKServices_GetBatteryPressingCount_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GetBatteryPressingCountResponse" message="tns:ICKServices_GetBatteryPressingCount_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAttachNameList">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GetAttachNameList" message="tns:ICKServices_GetAttachNameList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GetAttachNameListResponse" message="tns:ICKServices_GetAttachNameList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAttachName">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GetAttachName" message="tns:ICKServices_GetAttachName_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GetAttachNameResponse" message="tns:ICKServices_GetAttachName_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UploadPower">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/UploadPower" message="tns:ICKServices_UploadPower_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/UploadPowerResponse" message="tns:ICKServices_UploadPower_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="QueryIdtrans1tonInOnePanelByRcard">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/QueryIdtrans1tonInOnePanelByRcard" message="tns:ICKServices_QueryIdtrans1tonInOnePanelByRcard_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/QueryIdtrans1tonInOnePanelByRcardResponse" message="tns:ICKServices_QueryIdtrans1tonInOnePanelByRcard_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetBigBoardNos">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GetBigBoardNos" message="tns:ICKServices_GetBigBoardNos_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GetBigBoardNosResponse" message="tns:ICKServices_GetBigBoardNos_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CheckSpiProcessPassed">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/CheckSpiProcessPassed" message="tns:ICKServices_CheckSpiProcessPassed_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/CheckSpiProcessPassedResponse" message="tns:ICKServices_CheckSpiProcessPassed_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UploadAttach">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/UploadAttach" message="tns:ICKServices_UploadAttach_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/UploadAttachResponse" message="tns:ICKServices_UploadAttach_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UploadAttachList">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/UploadAttachList" message="tns:ICKServices_UploadAttachList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/UploadAttachListResponse" message="tns:ICKServices_UploadAttachList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetWoAttach">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICKServices/GetWoAttach" message="tns:ICKServices_GetWoAttach_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICKServices/GetWoAttachResponse" message="tns:ICKServices_GetWoAttach_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="NetTcpBinding_ICKServices" type="tns:ICKServices">
+    <wsp:PolicyReference URI="#NetTcpBinding_ICKServices_policy">
+    </wsp:PolicyReference>
+    <soap12:binding transport="http://schemas.microsoft.com/soap/tcp" />
+    <wsdl:operation name="TestConnection">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/TestConnection" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TestConnection2">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/TestConnection2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TestGetResultAndMessage">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/TestGetResultAndMessage" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TestGetResultList">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/TestGetResultList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TestError">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/TestError" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_Steps">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_Steps" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_Stations">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_Stations" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_WoInfoGet">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_WoInfoGet" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_WoSoftware">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_WoSoftware" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_WriteSN_Check">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_WriteSN_Check" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_UpdateSoftName">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_UpdateSoftName" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_WriteSN">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_WriteSN" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_PassStation">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_PassStation" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_FailStation">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_FailStation" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_RouteCheck">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_RouteCheck" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_Calltest_Parameter">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_Calltest_Parameter" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_Calltest_Parameter2">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_Calltest_Parameter2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_Calltest_Parameter4">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_Calltest_Parameter4" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_Scard">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_Scard" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_WoInfoForGiftBoxGetWeight">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_WoInfoForGiftBoxGetWeight" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_ImeiInfoGet">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_ImeiInfoGet" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_UpdateWipOpCodeByRcardAndOpCode">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_UpdateWipOpCodeByRcardAndOpCode" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_GiftBoxGetWeightPass">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_GiftBoxGetWeightPass" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="I_ScardForWoCode">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/I_ScardForWoCode" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSMTLines">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GetSMTLines" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPathCountByLineCode">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GetPathCountByLineCode" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetABforSmtWipStayOverTime">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GetABforSmtWipStayOverTime" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetABforSolderReuseOverTime">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GetABforSolderReuseOverTime" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CheckMaterialStatus">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/CheckMaterialStatus" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStopTime">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GetStopTime" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CheckAdmin">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/CheckAdmin" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CheckStopPower">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/CheckStopPower" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CheckLogin">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/CheckLogin" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CheckProPlan">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/CheckProPlan" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CheckProPlan2">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/CheckProPlan2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetEmergencyContact">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GetEmergencyContact" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGiftBoxWeighingParams">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GetGiftBoxWeighingParams" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGiftBoxWeighingParamsForItem">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GetGiftBoxWeighingParamsForItem" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CheckSnInWo">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/CheckSnInWo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SetGiftBoxPackWeight">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/SetGiftBoxPackWeight" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveWeighingCheckRecords">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/SaveWeighingCheckRecords" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveWeighingErro">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/SaveWeighingErro" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VerificationImeiGetImeiInfo">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/VerificationImeiGetImeiInfo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NetWorkKeyPutIn">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/NetWorkKeyPutIn" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NetWorkKeyRePutIn">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/NetWorkKeyRePutIn" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NetWorkKeyPutOut">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/NetWorkKeyPutOut" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CalibrationParameter2">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/CalibrationParameter2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GPSDataUpload">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GPSDataUpload" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GPSWIFIDataUpload">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GPSWIFIDataUpload" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetWoInfo">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GetWoInfo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetWoInfo2">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GetWoInfo2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSoftwareInfo">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GetSoftwareInfo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WriteSnCheck">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/WriteSnCheck" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WriteSnAndTestFail">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/WriteSnAndTestFail" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WriteImeiCheckAndPass">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/WriteImeiCheckAndPass" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AssyRouteCheck2">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/AssyRouteCheck2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WriteImeiGetImeiInfo">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/WriteImeiGetImeiInfo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="WriteImeiPass">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/WriteImeiPass" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ReWriteImeiRecord">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/ReWriteImeiRecord" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PrintPanelPcbCheck">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/PrintPanelPcbCheck" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PrintPanelPcbUpdate">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/PrintPanelPcbUpdate" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VerificationImeiGetImeiInfo2">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/VerificationImeiGetImeiInfo2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpLoadWriteImeiInfo">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/UpLoadWriteImeiInfo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAsusOrderInfo">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GetAsusOrderInfo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBatteryPressingCount">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GetBatteryPressingCount" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAttachNameList">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GetAttachNameList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAttachName">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GetAttachName" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UploadPower">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/UploadPower" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="QueryIdtrans1tonInOnePanelByRcard">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/QueryIdtrans1tonInOnePanelByRcard" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBigBoardNos">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GetBigBoardNos" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CheckSpiProcessPassed">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/CheckSpiProcessPassed" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UploadAttach">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/UploadAttach" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UploadAttachList">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/UploadAttachList" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetWoAttach">
+      <soap12:operation soapAction="http://tempuri.org/ICKServices/GetWoAttach" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="CKServices">
+    <wsdl:port name="NetTcpBinding_ICKServices" binding="tns:NetTcpBinding_ICKServices">
+      <soap12:address location="net.tcp://10.190.113.191:8133/tcp" />
+      <wsa10:EndpointReference>
+        <wsa10:Address>net.tcp://10.190.113.191:8133/tcp</wsa10:Address>
+      </wsa10:EndpointReference>
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
